@@ -1,0 +1,80 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+@theme {
+  --color-background: #F8F9FA;
+  /* Google Surface */
+  --color-foreground: #202124;
+  /* Google Text */
+
+  --color-primary: #1A73E8;
+  /* Google Blue */
+  --color-primary-foreground: #FFFFFF;
+
+  --color-secondary: #E8F0FE;
+  /* Google Light Blue Container */
+  --color-secondary-foreground: #1967D2;
+
+  --color-card: #FFFFFF;
+  --color-card-foreground: #202124;
+
+  --color-muted: #F1F3F4;
+  --color-muted-foreground: #5F6368;
+
+  --color-accent: #E8F0FE;
+  --color-accent-foreground: #1A73E8;
+
+  --color-destructive: #D93025;
+  --color-destructive-foreground: #FFFFFF;
+
+  --color-border: #DADCE0;
+  --color-input: #FFFFFF;
+  --color-ring: #1A73E8;
+
+  --radius-lg: 1.5rem;
+  --radius-md: 0.75rem;
+  --radius-sm: 0.5rem;
+  --radius-xl: 2rem;
+
+  --font-sans: "Outfit", sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@layer components {
+
+  /* M3 Elevated Card */
+  .m3-card {
+    background-color: var(--color-card);
+    color: var(--color-card-foreground);
+    border-radius: var(--radius-lg);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .m3-card:hover {
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    transform: translateY(-2px);
+  }
+
+  .m3-btn-base {
+    height: 2.75rem;
+    padding-left: 1.75rem;
+    padding-right: 1.75rem;
+    border-radius: 9999px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    transition: all 0.2s;
+  }
+}
